@@ -1,0 +1,13 @@
+google-generativeai==0.4.0
+Pillow==10.2.0
+python-dotenv==1.0.0
+pymupdf
+langchain-core
+transformers
+pillow
+torch
+numpy
+scikit-learn
+langchain
+langchain-community
+faiss-cpu
